@@ -23,6 +23,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Upstream Antigravity engine is not ported. Offline chat shipped in this fork (Qwen2.5-0.5B, device-confirmed downloading). Upstream 1.0.2 features (custom API model path, Fable retry, artifact download) live only in the upstream APK and are not in the open-source tree.
 - Upstream entries below are historical, from Pol Cloudflare Bridge by imgutss.
 
+## [Upstream 1.0.3] - 2026-11-29
+
+### ℹ️ Notes (upstream release — docs + selected patches, no native source)
+- Upstream released 1.0.3: Pol Studio (Liquid Obsidian UI, Vibe Studio, My Creations), Live Web Browser Agent, 8-provider Custom API hub, MCP (26 tools + Polyfork 3D), 1,404 offline skills vault (48 packs, 8,680 reference files from 49 GitHub repos), Auto Watchers, dual split-tunnel + PolGoogleRetry. The upstream commits changed docs only; the 1.0.3 app changes are NOT in the open-source tree, so they are NOT in this fork.
+- Selected client-side patches ARE published and copied verbatim to `android/patches/v1.0.3/` (pol_studio_ui.js, pol-bridge.js, pol-papermorph.css/js, skills-manifest.json) — reference only, NOT wired into this app: they need the native LiveStageServer / PolSkillHub / PolAgentRpcServer backend, which upstream did not publish. The skills bundle itself (skills-bundle.zip, 10,084 CRC-verified entries) ships only inside the upstream APK.
+- Upstream APK: `Pol-Cloudflare-Bridge-1.0.3.apk`, 205,824,807 bytes (~196.3 MB), versionCode 48, versionName 1.0.3, package app.pol.bridge, Android 8–15. SHA-256 `b46506ea3617c2eed99d5792dfb19c3c30f56220787856846e8283ae742060ec`, MD5 `2d9b9bf5fd0a1f79fd6bb8136529d57b`, signing cert SHA-256 `a3ea64725abcae0896a65018cff38eb6d42a4e4e6de2723939520d503f5faeda` (same key as 1.0.2, upgrades in place).
+- Public APK contains an extractable bridge credential; treat it as exposed. Upstream also ships 6 offline GGUF models in its APK (Dorna 2 8B Persian, Qwen 3/3.5, Gemma 3 12B, Aya Expanse 8B); this fork still ships the single Qwen2.5-0.5B offline model only.
+
+---
+
 ## [Upstream 1.0.2] - 2026-11-22
 
 ### ℹ️ Notes (upstream release — docs-only sync, no code in the repo)

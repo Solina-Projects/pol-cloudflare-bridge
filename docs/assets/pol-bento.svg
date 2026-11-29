@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 264" width="1200" height="264" fill="none">
+  <rect x="1" y="1" width="1198" height="262" rx="22" fill="#070913" stroke="#1E293B" stroke-width="1.2"/>
+
+  <!-- Card 1: Cloudflare Bridge, Muse & Gemini -->
+  <g transform="translate(20, 20)">
+    <rect width="275" height="224" rx="16" fill="#181213" stroke="#FB923C" stroke-opacity="0.38" stroke-width="1.2"/>
+    <path d="M22 1.2 H118" stroke="#FB923C" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- Cloud & Bridge Icon -->
+    <rect x="20" y="22" width="42" height="42" rx="12" fill="#301A10" stroke="#FB923C" stroke-opacity="0.48"/>
+    <path d="M31 48 H50 A5 5 0 0 0 50 38.5 A7 7 0 0 0 36.5 36 A5.5 5.5 0 0 0 31 48 Z" fill="#FB923C" fill-opacity="0.22" stroke="#FB923C" stroke-width="1.7" stroke-linejoin="round"/>
+    <text x="252" y="47" text-anchor="end" fill="#FB923C" fill-opacity="0.72" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">01</text>
+
+    <text x="20" y="96" fill="#F8FAFC" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="16" font-weight="700">Bridge · Muse · Gemini</text>
+    <text x="20" y="119" fill="#94A3B8" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="12.5">1-click Cloudflare Worker setup,</text>
+    <text x="20" y="137" fill="#94A3B8" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="12.5">Meta Muse smart login assist &amp;</text>
+    <text x="20" y="155" fill="#94A3B8" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="12.5">Google Gemini with keyboard fix.</text>
+
+    <rect x="20" y="178" width="108" height="25" rx="12.5" fill="#301A10" stroke="#FB923C" stroke-opacity="0.40"/>
+    <text x="74" y="194.5" text-anchor="middle" fill="#FDBA74" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="11" font-weight="600">Auto Worker</text>
+    <rect x="136" y="178" width="104" height="25" rx="12.5" fill="#151C32" stroke="#334155"/>
+    <text x="188" y="194.5" text-anchor="middle" fill="#CBD5E1" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="11" font-weight="600">Split-Tunnel</text>
+  </g>
+
+  <!-- Card 2: Antigravity + Pol Studio -->
+  <g transform="translate(315, 20)">
+    <rect width="275" height="224" rx="16" fill="#110E25" stroke="#C084FC" stroke-opacity="0.38" stroke-width="1.2"/>
+    <path d="M22 1.2 H118" stroke="#C084FC" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- Live Browser / Studio Window Icon -->
+    <rect x="20" y="22" width="42" height="42" rx="12" fill="#23143F" stroke="#C084FC" stroke-opacity="0.48"/>
+    <rect x="29.5" y="33" width="23" height="19.5" rx="4" fill="#C084FC" fill-opacity="0.16" stroke="#C084FC" stroke-width="1.7"/>
+    <circle cx="33.5" cy="37" r="1.3" fill="#C084FC"/>
+    <circle cx="37.5" cy="37" r="1.3" fill="#C084FC" fill-opacity="0.7"/>
+    <polygon points="39,41 46,45 39,49" fill="#C084FC"/>
+    <text x="252" y="47" text-anchor="end" fill="#C084FC" fill-opacity="0.72" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">02</text>
+
+    <text x="20" y="96" fill="#F8FAFC" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="16" font-weight="700">Antigravity &amp; Studio</text>
+    <text x="20" y="119" fill="#94A3B8" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="12.5">Live Web Agent, 8 encrypted APIs,</text>
+    <text x="20" y="137" fill="#94A3B8" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="12.5">Multi-Model Team, 26 MCP tools,</text>
+    <text x="20" y="155" fill="#94A3B8" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="12.5">Polyfork 3D &amp; Web-to-APK signer.</text>
+
+    <rect x="20" y="178" width="96" height="25" rx="12.5" fill="#23143F" stroke="#C084FC" stroke-opacity="0.40"/>
+    <text x="68" y="194.5" text-anchor="middle" fill="#E9D5FF" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="11" font-weight="600">Live Web</text>
+    <rect x="124" y="178" width="104" height="25" rx="12.5" fill="#151C32" stroke="#334155"/>
+    <text x="176" y="194.5" text-anchor="middle" fill="#CBD5E1" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="11" font-weight="600">APK Builder</text>
+  </g>
+
+  <!-- Card 3: 1,404 Skills & Live Stage -->
+  <g transform="translate(610, 20)">
+    <rect width="275" height="224" rx="16" fill="#0D1224" stroke="#22D3EE" stroke-opacity="0.36" stroke-width="1.2"/>
+    <path d="M22 1.2 H118" stroke="#22D3EE" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- Layers Stack Icon -->
+    <rect x="20" y="22" width="42" height="42" rx="12" fill="#0E2938" stroke="#22D3EE" stroke-opacity="0.48"/>
+    <path d="M41 32 L51 37.5 L41 43 L31 37.5 Z" fill="#22D3EE" fill-opacity="0.22" stroke="#22D3EE" stroke-width="1.7" stroke-linejoin="round"/>
+    <path d="M31 43 L41 48.5 L51 43" fill="none" stroke="#22D3EE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M31 48.5 L41 54 L51 48.5" fill="none" stroke="#22D3EE" stroke-opacity="0.72" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="252" y="47" text-anchor="end" fill="#22D3EE" fill-opacity="0.72" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">03</text>
+
+    <text x="20" y="96" fill="#F8FAFC" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="16" font-weight="700">1,404 Skills &amp; Stage</text>
+    <text x="20" y="119" fill="#94A3B8" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="12.5">48 packs &amp; 8,680 refs offline,</text>
+    <text x="20" y="137" fill="#94A3B8" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="12.5">11 local libs, Vibe Studio, QA,</text>
+    <text x="20" y="155" fill="#94A3B8" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="12.5">PDF/PPTX/IG &amp; web watchers.</text>
+
+    <rect x="20" y="178" width="106" height="25" rx="12.5" fill="#0E2938" stroke="#22D3EE" stroke-opacity="0.40"/>
+    <text x="73" y="194.5" text-anchor="middle" fill="#67E8F9" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="11" font-weight="600">11 Offline Libs</text>
+    <rect x="134" y="178" width="96" height="25" rx="12.5" fill="#151C32" stroke="#334155"/>
+    <text x="182" y="194.5" text-anchor="middle" fill="#CBD5E1" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="11" font-weight="600">WebView QA</text>
+  </g>
+
+  <!-- Card 4: Offline GGUF AI -->
+  <g transform="translate(905, 20)">
+    <rect width="275" height="224" rx="16" fill="#0A1A1A" stroke="#34D399" stroke-opacity="0.36" stroke-width="1.2"/>
+    <path d="M22 1.2 H118" stroke="#34D399" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- CPU Chip Icon -->
+    <rect x="20" y="22" width="42" height="42" rx="12" fill="#0B2E26" stroke="#34D399" stroke-opacity="0.48"/>
+    <rect x="33" y="35" width="16" height="16" rx="3.5" fill="#34D399" fill-opacity="0.20" stroke="#34D399" stroke-width="1.7"/>
+    <circle cx="41" cy="43" r="2.6" fill="#34D399"/>
+    <path d="M37 31 V35" stroke="#34D399" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M45 31 V35" stroke="#34D399" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M37 51 V55" stroke="#34D399" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M45 51 V55" stroke="#34D399" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="252" y="47" text-anchor="end" fill="#34D399" fill-opacity="0.72" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">04</text>
+
+    <text x="20" y="96" fill="#F8FAFC" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="16" font-weight="700">Offline GGUF AI</text>
+    <text x="20" y="119" fill="#94A3B8" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="12.5">6 ready models (Dorna 2 FA,</text>
+    <text x="20" y="137" fill="#94A3B8" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="12.5">Qwen 3/3.5, Gemma 3, Aya 8B)</text>
+    <text x="20" y="155" fill="#94A3B8" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="12.5">on llama.cpp ARM64 — zero net.</text>
+
+    <rect x="20" y="178" width="98" height="25" rx="12.5" fill="#0B2E26" stroke="#34D399" stroke-opacity="0.40"/>
+    <text x="69" y="194.5" text-anchor="middle" fill="#6EE7B7" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="11" font-weight="600">6 Models</text>
+    <rect x="126" y="178" width="106" height="25" rx="12.5" fill="#151C32" stroke="#334155"/>
+    <text x="179" y="194.5" text-anchor="middle" fill="#CBD5E1" font-family="Inter, 'Helvetica Neue', 'DejaVu Sans', Arial, sans-serif" font-size="11" font-weight="600">SHA-256 + RAM</text>
+  </g>
+</svg>

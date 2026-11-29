@@ -1,0 +1,697 @@
+{
+  "release": "1.0.3",
+  "versionCode": 48,
+  "total_offline_skills": 1404,
+  "total_reference_files": 8680,
+  "total_packs": 48,
+  "total_source_repositories": 49,
+  "categories": {
+    "3d": 174,
+    "creative": 62,
+    "design": 377,
+    "education": 3,
+    "engineering": 162,
+    "interactive": 6,
+    "research": 286,
+    "science": 178,
+    "security": 89,
+    "social": 67
+  },
+  "offline_libraries": [
+    "echarts.min.js",
+    "katex.min.css",
+    "katex.min.js",
+    "matter.min.js",
+    "mermaid.min.js",
+    "pol-bridge.js",
+    "pol-papermorph.css",
+    "pol-papermorph.js",
+    "rough.min.js",
+    "three.bundle.js",
+    "tone.min.js"
+  ],
+  "packs": [
+    {
+      "pack": "anthropic-work",
+      "skills": 252,
+      "refs": 877,
+      "categories": {
+        "research": 252
+      },
+      "sample_ids": [
+        "anthropic-work-instrument-data-to-allotrope",
+        "anthropic-work-nextflow-development",
+        "anthropic-work-scientific-problem-selection",
+        "anthropic-work-scvi-tools",
+        "anthropic-work-single-cell-rna-qc"
+      ]
+    },
+    {
+      "pack": "mengto",
+      "skills": 228,
+      "refs": 1083,
+      "categories": {
+        "3d": 66,
+        "engineering": 25,
+        "creative": 28,
+        "design": 109
+      },
+      "sample_ids": [
+        "mengto-3d-cloth-material",
+        "mengto-3d-construction-sequence",
+        "mengto-3d-falling-leaves",
+        "mengto-3d-feature-objects",
+        "mengto-3d-four-seasons"
+      ]
+    },
+    {
+      "pack": "kdense",
+      "skills": 177,
+      "refs": 1797,
+      "categories": {
+        "science": 177
+      },
+      "sample_ids": [
+        "kdense-13c-metabolic-flux",
+        "kdense-adaptyv",
+        "kdense-aeon",
+        "kdense-alphagenome",
+        "kdense-analytical-method-validation"
+      ]
+    },
+    {
+      "pack": "podo-design",
+      "skills": 171,
+      "refs": 171,
+      "categories": {
+        "design": 171
+      },
+      "sample_ids": [
+        "podo-design-accessibility-agents",
+        "podo-design-accessibility-catalogue",
+        "podo-design-addyosmani-quality",
+        "podo-design-agentic-design-systems",
+        "podo-design-ai-graphic-design-skill"
+      ]
+    },
+    {
+      "pack": "bughunter",
+      "skills": 85,
+      "refs": 21,
+      "categories": {
+        "security": 85
+      },
+      "sample_ids": [
+        "bughunter-apk-redteam-pipeline",
+        "bughunter-bb-local-toolkit",
+        "bughunter-bb-methodology",
+        "bughunter-bug-bounty",
+        "bughunter-bugcrowd-reporting"
+      ]
+    },
+    {
+      "pack": "gamedev",
+      "skills": 80,
+      "refs": 146,
+      "categories": {
+        "3d": 80
+      },
+      "sample_ids": [
+        "gamedev-router",
+        "gamedev-ai-behavior-trees-utility-ai",
+        "gamedev-audio-design",
+        "gamedev-camera-systems",
+        "gamedev-create-game-assets"
+      ]
+    },
+    {
+      "pack": "marketing",
+      "skills": 53,
+      "refs": 409,
+      "categories": {
+        "social": 53
+      },
+      "sample_ids": [
+        "ab-testing",
+        "ad-creative",
+        "ads",
+        "ai-seo",
+        "analytics"
+      ]
+    },
+    {
+      "pack": "pocock",
+      "skills": 39,
+      "refs": 69,
+      "categories": {
+        "engineering": 39
+      },
+      "sample_ids": [
+        "ask-matt",
+        "code-review",
+        "codebase-design",
+        "diagnosing-bugs",
+        "domain-modeling"
+      ]
+    },
+    {
+      "pack": "addyosmani",
+      "skills": 26,
+      "refs": 25,
+      "categories": {
+        "engineering": 26
+      },
+      "sample_ids": [
+        "accessibility-engineering",
+        "api-and-interface-design",
+        "browser-testing-with-devtools",
+        "ci-cd-and-automation",
+        "code-review-and-quality"
+      ]
+    },
+    {
+      "pack": "context-eng",
+      "skills": 26,
+      "refs": 229,
+      "categories": {
+        "engineering": 26
+      },
+      "sample_ids": [
+        "context-eng",
+        "context-eng-book-sft-pipeline",
+        "context-eng-digital-brain-skill",
+        "context-eng-interleaved-thinking",
+        "context-eng-comprehensive-research-agent"
+      ]
+    },
+    {
+      "pack": "impeccable",
+      "skills": 23,
+      "refs": 1312,
+      "categories": {
+        "design": 23
+      },
+      "sample_ids": [
+        "impeccable",
+        "impeccable-impeccable",
+        "impeccable-impeccable-2",
+        "impeccable-impeccable-3",
+        "impeccable-impeccable-4"
+      ]
+    },
+    {
+      "pack": "minimax-studio",
+      "skills": 23,
+      "refs": 232,
+      "categories": {
+        "design": 23
+      },
+      "sample_ids": [
+        "minimax-studio-pr-review",
+        "minimax-studio-color-font-skill",
+        "minimax-studio-design-style-skill",
+        "minimax-studio-ppt-editing-skill",
+        "minimax-studio-ppt-orchestra-skill"
+      ]
+    },
+    {
+      "pack": "huggingface",
+      "skills": 20,
+      "refs": 95,
+      "categories": {
+        "research": 20
+      },
+      "sample_ids": [
+        "hf-cli",
+        "hf-cloud-aws-context-discovery",
+        "hf-cloud-python-env-setup",
+        "hf-cloud-sagemaker-deployment-planner",
+        "hf-cloud-sagemaker-iam-preflight"
+      ]
+    },
+    {
+      "pack": "anthropic",
+      "skills": 20,
+      "refs": 227,
+      "categories": {
+        "engineering": 8,
+        "creative": 3,
+        "design": 4,
+        "interactive": 5
+      },
+      "sample_ids": [
+        "academy-guide",
+        "algorithmic-art",
+        "brand-guidelines",
+        "canvas-design",
+        "claude-api"
+      ]
+    },
+    {
+      "pack": "emil-motion",
+      "skills": 20,
+      "refs": 9,
+      "categories": {
+        "design": 20
+      },
+      "sample_ids": [
+        "animate-expo",
+        "animate",
+        "animation-performance",
+        "animation-vocabulary",
+        "apple-design"
+      ]
+    },
+    {
+      "pack": "pol-native",
+      "skills": 18,
+      "refs": 0,
+      "categories": {
+        "3d": 4,
+        "design": 2,
+        "creative": 3,
+        "education": 1,
+        "engineering": 2,
+        "social": 1,
+        "security": 2,
+        "research": 1,
+        "science": 1,
+        "interactive": 1
+      },
+      "sample_ids": [
+        "threejs-photoreal-studio",
+        "threejs-games-mint",
+        "polyfork-3d-assets",
+        "sprite-stacking-2d3d",
+        "ui-anti-slop-liquid-glass"
+      ]
+    },
+    {
+      "pack": "superpowers",
+      "skills": 15,
+      "refs": 58,
+      "categories": {
+        "engineering": 15
+      },
+      "sample_ids": [
+        "brainstorming",
+        "diagnosing-superpowers",
+        "dispatching-parallel-agents",
+        "executing-plans",
+        "finishing-a-development-branch"
+      ]
+    },
+    {
+      "pack": "remotion",
+      "skills": 14,
+      "refs": 195,
+      "categories": {
+        "creative": 14
+      },
+      "sample_ids": [
+        "remotion-best-practices",
+        "remotion-captions",
+        "remotion-create",
+        "remotion-docs",
+        "remotion-elements"
+      ]
+    },
+    {
+      "pack": "instagram",
+      "skills": 13,
+      "refs": 9,
+      "categories": {
+        "social": 13
+      },
+      "sample_ids": [
+        "ig-audit",
+        "ig-caption",
+        "ig-carousel",
+        "ig-comment",
+        "ig-dm"
+      ]
+    },
+    {
+      "pack": "uiux-promax",
+      "skills": 13,
+      "refs": 241,
+      "categories": {
+        "design": 13
+      },
+      "sample_ids": [
+        "banner-design",
+        "brand",
+        "design-system",
+        "design",
+        "slides"
+      ]
+    },
+    {
+      "pack": "youtube",
+      "skills": 12,
+      "refs": 24,
+      "categories": {
+        "research": 12
+      },
+      "sample_ids": [
+        "captions",
+        "subtitles",
+        "transcript",
+        "transcriptapi",
+        "video-transcript"
+      ]
+    },
+    {
+      "pack": "mint-3d",
+      "skills": 9,
+      "refs": 77,
+      "categories": {
+        "3d": 9
+      },
+      "sample_ids": [
+        "mint-threejs-skills",
+        "threejs-app-director",
+        "threejs-debug-profiler",
+        "threejs-game-director",
+        "threejs-game-ui-designer"
+      ]
+    },
+    {
+      "pack": "vercel",
+      "skills": 9,
+      "refs": 218,
+      "categories": {
+        "engineering": 9
+      },
+      "sample_ids": [
+        "composition-patterns",
+        "deploy-to-vercel",
+        "react-best-practices",
+        "react-native-skills",
+        "react-view-transitions"
+      ]
+    },
+    {
+      "pack": "open-3d",
+      "skills": 8,
+      "refs": 34,
+      "categories": {
+        "3d": 8
+      },
+      "sample_ids": [
+        "alpha-cutout",
+        "cursor-rig",
+        "exploded-view",
+        "frame-capture",
+        "motion-assets"
+      ]
+    },
+    {
+      "pack": "archify",
+      "skills": 6,
+      "refs": 99,
+      "categories": {
+        "engineering": 6
+      },
+      "sample_ids": [
+        "archify-review",
+        "archify-tuning",
+        "simplify-codebase",
+        "test-value",
+        "archify-pr"
+      ]
+    },
+    {
+      "pack": "alesha",
+      "skills": 6,
+      "refs": 90,
+      "categories": {
+        "creative": 6
+      },
+      "sample_ids": [
+        "h3-long-video",
+        "h3-ref-prompt",
+        "h3-t2v-prompt",
+        "hand-drawn-canvas-animation",
+        "lyric-music-video"
+      ]
+    },
+    {
+      "pack": "nvidia-eval",
+      "skills": 6,
+      "refs": 34,
+      "categories": {
+        "engineering": 6
+      },
+      "sample_ids": [
+        "nvidia-eval-skillevaluator",
+        "nvidia-eval-api-caller",
+        "nvidia-eval-calculator",
+        "nvidia-eval-create-custom-grader",
+        "nvidia-eval-task-list"
+      ]
+    },
+    {
+      "pack": "motion-pro",
+      "skills": 5,
+      "refs": 4,
+      "categories": {
+        "creative": 5
+      },
+      "sample_ids": [
+        "motion-pro-generative-media-director",
+        "motion-pro-motion-director",
+        "motion-pro-remotion-video-agent",
+        "motion-pro-site-motion-excellence-director",
+        "motion-pro-web-motion-auditor"
+      ]
+    },
+    {
+      "pack": "kubai",
+      "skills": 3,
+      "refs": 78,
+      "categories": {
+        "design": 3
+      },
+      "sample_ids": [
+        "kubai",
+        "duotone",
+        "line"
+      ]
+    },
+    {
+      "pack": "threejs-code",
+      "skills": 3,
+      "refs": 183,
+      "categories": {
+        "3d": 3
+      },
+      "sample_ids": [
+        "code-building-configurator-threejs",
+        "code-three-advanced-techniques",
+        "code-threejs-conference"
+      ]
+    },
+    {
+      "pack": "brag",
+      "skills": 2,
+      "refs": 21,
+      "categories": {
+        "creative": 2
+      },
+      "sample_ids": [
+        "brag-slim",
+        "brag"
+      ]
+    },
+    {
+      "pack": "appllama",
+      "skills": 2,
+      "refs": 9,
+      "categories": {
+        "design": 2
+      },
+      "sample_ids": [
+        "appllama-app-design-skill",
+        "appllama-usage"
+      ]
+    },
+    {
+      "pack": "ronykax",
+      "skills": 2,
+      "refs": 24,
+      "categories": {
+        "design": 2
+      },
+      "sample_ids": [
+        "draw-icons",
+        "shadcn-theme"
+      ]
+    },
+    {
+      "pack": "cloudflare",
+      "skills": 1,
+      "refs": 15,
+      "categories": {
+        "security": 1
+      },
+      "sample_ids": [
+        "cloudflare-security-audit"
+      ]
+    },
+    {
+      "pack": "papermorph",
+      "skills": 1,
+      "refs": 80,
+      "categories": {
+        "education": 1
+      },
+      "sample_ids": [
+        "papermorph"
+      ]
+    },
+    {
+      "pack": "3dicon",
+      "skills": 1,
+      "refs": 14,
+      "categories": {
+        "creative": 1
+      },
+      "sample_ids": [
+        "3dicon"
+      ]
+    },
+    {
+      "pack": "sprite-stacking",
+      "skills": 1,
+      "refs": 3,
+      "categories": {
+        "3d": 1
+      },
+      "sample_ids": [
+        "sprite-stacking"
+      ]
+    },
+    {
+      "pack": "last30days",
+      "skills": 1,
+      "refs": 80,
+      "categories": {
+        "research": 1
+      },
+      "sample_ids": [
+        "last30days"
+      ]
+    },
+    {
+      "pack": "apk-reverse",
+      "skills": 1,
+      "refs": 80,
+      "categories": {
+        "security": 1
+      },
+      "sample_ids": [
+        "apk-reverse"
+      ]
+    },
+    {
+      "pack": "anti-slop-jalaal",
+      "skills": 1,
+      "refs": 11,
+      "categories": {
+        "design": 1
+      },
+      "sample_ids": [
+        "anti-ai-slop-design"
+      ]
+    },
+    {
+      "pack": "anti-slop-wolf",
+      "skills": 1,
+      "refs": 21,
+      "categories": {
+        "design": 1
+      },
+      "sample_ids": [
+        "anti-slop-design"
+      ]
+    },
+    {
+      "pack": "shadcn",
+      "skills": 1,
+      "refs": 4,
+      "categories": {
+        "design": 1
+      },
+      "sample_ids": [
+        "improve"
+      ]
+    },
+    {
+      "pack": "kalleh-3d",
+      "skills": 1,
+      "refs": 22,
+      "categories": {
+        "3d": 1
+      },
+      "sample_ids": [
+        "code-kalleh-icecream-3d-showcase"
+      ]
+    },
+    {
+      "pack": "anatomy",
+      "skills": 1,
+      "refs": 80,
+      "categories": {
+        "3d": 1
+      },
+      "sample_ids": [
+        "anatomy"
+      ]
+    },
+    {
+      "pack": "diagram-design",
+      "skills": 1,
+      "refs": 80,
+      "categories": {
+        "design": 1
+      },
+      "sample_ids": [
+        "diagram-design"
+      ]
+    },
+    {
+      "pack": "taste-skill",
+      "skills": 1,
+      "refs": 80,
+      "categories": {
+        "design": 1
+      },
+      "sample_ids": [
+        "taste-skill"
+      ]
+    },
+    {
+      "pack": "scroll-world",
+      "skills": 1,
+      "refs": 5,
+      "categories": {
+        "3d": 1
+      },
+      "sample_ids": [
+        "scroll-world"
+      ]
+    },
+    {
+      "pack": "manim",
+      "skills": 1,
+      "refs": 5,
+      "categories": {
+        "education": 1
+      },
+      "sample_ids": [
+        "manim-skill"
+      ]
+    }
+  ]
+}
