@@ -23,6 +23,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Upstream Antigravity engine is not ported. Offline chat shipped in this fork (Qwen2.5-0.5B, device-confirmed downloading). Upstream 1.0.2 features (custom API model path, Fable retry, artifact download) live only in the upstream APK and are not in the open-source tree.
 - Upstream entries below are historical, from Pol Cloudflare Bridge by imgutss.
 
+## [Upstream 1.0.4] - 2026-11-30
+
+### ℹ️ Notes (upstream release — docs + selected patches, no native source)
+- Upstream released 1.0.4: root-cause fix for Custom API `HTTP 502 upstream_error` on tool & subagent calls. The three Custom API protocol translators (PolProtocol, ResponsesProtocol, AnthropicProtocol) now dispatch on part type (functionResponse / function_response) independently of role; plus Auto-Heal for previously broken chats, call_id hygiene + FIFO matching + legacy deduplication, parallel-tool visuals & compactor safety, streaming & org.json hardening, and full internal version alignment (versionCode 49). The upstream commit changed docs only; the 1.0.4 app changes are NOT in the open-source tree, so they are NOT in this fork.
+- Selected Java protocol sources ARE published and copied verbatim to `android/patches/v1.0.4/` (PolProtocol.java, ResponsesProtocol.java, AnthropicProtocol.java, PolStreamAdapter.java) — reference only, NOT wired into this app: they belong to the upstream Custom API hub / Antigravity engine (PolAgentRpcServer, classes3.dex), which does not exist in this fork. This fork has no Custom API tool calls, so the 502 fix does not apply here.
+- Upstream APK: `Pol-Cloudflare-Bridge-1.0.4.apk`, 205,816,615 bytes (~196.3 MB), versionCode 49, versionName 1.0.4, package app.pol.bridge, Android 8–15. SHA-256 `790636f392eb8e12b006bddef9a06877fd624b3308c62bd8bf0a3afe7732dae0`, MD5 `b52354c7b23d0dc7b794846d17673cf4`, signing cert SHA-256 `a3ea64725abcae0896a65018cff38eb6d42a4e4e6de2723939520d503f5faeda` (same key as 1.0.2/1.0.3, upgrades in place).
+- Public APK contains an extractable bridge credential; treat it as exposed.
+
+---
+
 ## [Upstream 1.0.3] - 2026-11-29
 
 ### ℹ️ Notes (upstream release — docs + selected patches, no native source)
