@@ -56,6 +56,24 @@
 
     move-result-object v3
 
+    iget-object v7, v1, Lapp/solina/cfbridge/LlmBridge$4;->val$act:Lapp/solina/cfbridge/MainActivity;
+
+    const-string v5, "solina_llm"
+
+    const/4 v6, 0x0
+
+    invoke-virtual {v7, v5, v6}, Landroid/app/Activity;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+
+    move-result-object v7
+
+    const-string v5, "model_url"
+
+    const-string v6, "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/main/qwen2.5-0.5b-instruct-q4_k_m.gguf"
+
+    invoke-interface {v7, v5, v6}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v5
+
     .line 120
     :try_start_c
     invoke-virtual {v3}, Ljava/io/File;->getParentFile()Ljava/io/File;
@@ -71,8 +89,6 @@
     .line 124
     :cond_15
     new-instance v4, Ljava/net/URL;
-
-    const-string v5, "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/main/qwen2.5-0.5b-instruct-q4_k_m.gguf"
 
     invoke-direct {v4, v5}, Ljava/net/URL;-><init>(Ljava/lang/String;)V
 

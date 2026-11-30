@@ -105,7 +105,7 @@
 .end method
 
 .method public static modelFile(Landroid/app/Activity;)Ljava/io/File;
-    .registers 4
+    .registers 5
 
     .line 41
     const/4 v0, 0x0
@@ -124,7 +124,21 @@
 
     .line 45
     :cond_b
-    new-instance p0, Ljava/io/File;
+    const-string v1, "solina_llm"
+
+    const/4 v2, 0x0
+
+    invoke-virtual {p0, v1, v2}, Landroid/app/Activity;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+
+    move-result-object v1
+
+    const-string v2, "model_file"
+
+    const-string v3, "qwen2.5-0.5b-instruct-q4_k_m.gguf"
+
+    invoke-interface {v1, v2, v3}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v3
 
     new-instance v1, Ljava/io/File;
 
@@ -132,9 +146,9 @@
 
     invoke-direct {v1, v0, v2}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
 
-    const-string v0, "qwen2.5-0.5b-instruct-q4_k_m.gguf"
+    new-instance p0, Ljava/io/File;
 
-    invoke-direct {p0, v1, v0}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
+    invoke-direct {p0, v1, v3}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
 
     return-object p0
 .end method
@@ -186,14 +200,49 @@
 
     move-result v0
 
-    if-eqz v0, :cond_27
+    if-eqz v0, :cond_clear
 
     .line 58
     invoke-static {p0, p2}, Lapp/solina/cfbridge/LlmBridge;->startGenerate(Lapp/solina/cfbridge/MainActivity;Ljava/lang/String;)V
 
     goto :goto_48
 
+    :cond_clear
     const-string v0, "clear"
+
+    invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_select
+
+    new-instance v0, Ljava/lang/Thread;
+
+    new-instance p1, Lapp/solina/cfbridge/LlmBridge$6;
+
+    invoke-direct {p1, p0}, Lapp/solina/cfbridge/LlmBridge$6;-><init>(Lapp/solina/cfbridge/MainActivity;)V
+
+    invoke-direct {v0, p1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;)V
+
+    invoke-virtual {v0}, Ljava/lang/Thread;->start()V
+
+    goto :goto_48
+
+    :cond_select
+    const-string v0, "select"
+
+    invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_delete
+
+    invoke-static {p0, p2}, Lapp/solina/cfbridge/LlmBridge;->selectModel(Lapp/solina/cfbridge/MainActivity;Ljava/lang/String;)V
+
+    goto :goto_48
+
+    :cond_delete
+    const-string v0, "delete"
 
     invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -203,9 +252,9 @@
 
     new-instance v0, Ljava/lang/Thread;
 
-    new-instance p1, Lapp/solina/cfbridge/LlmBridge$6;
+    new-instance p1, Lapp/solina/cfbridge/LlmBridge$7;
 
-    invoke-direct {p1, p0}, Lapp/solina/cfbridge/LlmBridge$6;-><init>(Lapp/solina/cfbridge/MainActivity;)V
+    invoke-direct {p1, p0, p2}, Lapp/solina/cfbridge/LlmBridge$7;-><init>(Lapp/solina/cfbridge/MainActivity;Ljava/lang/String;)V
 
     invoke-direct {v0, p1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;)V
 
@@ -253,6 +302,156 @@
     .line 72
     :cond_48
     :goto_48
+    return-void
+.end method
+
+.method private static selectModel(Lapp/solina/cfbridge/MainActivity;Ljava/lang/String;)V
+    .registers 8
+
+    const-string v0, "qwen2.5-0.5b-instruct-q4_k_m.gguf"
+
+    const-string v1, "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/main/qwen2.5-0.5b-instruct-q4_k_m.gguf"
+
+    if-eqz p1, :cond_default_id
+
+    const-string v4, "dorna2-8b"
+
+    invoke-virtual {v4, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_next1
+
+    const-string v0, "dorna2-llama3.1-8b-instruct-q4_k_m.gguf"
+
+    const-string v1, "https://huggingface.co/aeranginkaman/Dorna2-Llama3.1-8B-Instruct-Q4_K_M-GGUF/resolve/0e6b14900c1598ad1ec89eb611fc062edd15bb46/dorna2-llama3.1-8b-instruct-q4_k_m.gguf"
+
+    goto :cond_store
+
+    :cond_next1
+    const-string v4, "qwen35-4b"
+
+    invoke-virtual {v4, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_next2
+
+    const-string v0, "Qwen3.5-4B-Q4_K_M.gguf"
+
+    const-string v1, "https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/resolve/e87f176479d0855a907a41277aca2f8ee7a09523/Qwen3.5-4B-Q4_K_M.gguf"
+
+    goto :cond_store
+
+    :cond_next2
+    const-string v4, "aya-expanse-8b"
+
+    invoke-virtual {v4, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_next3
+
+    const-string v0, "aya-expanse-8b-Q4_K_M.gguf"
+
+    const-string v1, "https://huggingface.co/bartowski/aya-expanse-8b-GGUF/resolve/f9d62ed0c58e6f2ae17975df990b1b8a4013b596/aya-expanse-8b-Q4_K_M.gguf"
+
+    goto :cond_store
+
+    :cond_next3
+    const-string v4, "qwen35-9b"
+
+    invoke-virtual {v4, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_next4
+
+    const-string v0, "Qwen3.5-9B-Q4_K_M.gguf"
+
+    const-string v1, "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/resolve/3885219b6810b007914f3a7950a8d1b469d598a5/Qwen3.5-9B-Q4_K_M.gguf"
+
+    goto :cond_store
+
+    :cond_next4
+    const-string v4, "gemma3-12b"
+
+    invoke-virtual {v4, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_next5
+
+    const-string v0, "gemma-3-12b-it-Q4_K_M.gguf"
+
+    const-string v1, "https://huggingface.co/unsloth/gemma-3-12b-it-GGUF/resolve/d15e4c7dc21dc55d56bf8549db57a71ad8a2a35d/gemma-3-12b-it-Q4_K_M.gguf"
+
+    goto :cond_store
+
+    :cond_next5
+    const-string v4, "qwen3-14b"
+
+    invoke-virtual {v4, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_default_id
+
+    const-string v0, "Qwen3-14B-Q4_K_M.gguf"
+
+    const-string v1, "https://huggingface.co/Qwen/Qwen3-14B-GGUF/resolve/530227a7d994db8eca5ab5ced2fb692b614357fd/Qwen3-14B-Q4_K_M.gguf"
+
+    goto :cond_store
+
+    :cond_default_id
+    const-string p1, "qwen2.5-0.5b"
+
+    :cond_store
+    const-string v4, "solina_llm"
+
+    const/4 v5, 0x0
+
+    invoke-virtual {p0, v4, v5}, Landroid/app/Activity;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+
+    move-result-object v4
+
+    invoke-interface {v4}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v4
+
+    const-string v5, "model_file"
+
+    invoke-interface {v4, v5, v0}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v4
+
+    const-string v5, "model_url"
+
+    invoke-interface {v4, v5, v1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v4
+
+    const-string v5, "model_id"
+
+    invoke-interface {v4, v5, p1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v4
+
+    invoke-interface {v4}, Landroid/content/SharedPreferences$Editor;->apply()V
+
+    :try_start_unload
+    invoke-static {}, Lapp/solina/cfbridge/PolNative;->unload()V
+    :try_end_unload
+    .catchall {:try_start_unload .. :try_end_unload} :catchall_unload
+
+    goto :cond_after_unload
+
+    :catchall_unload
+    move-exception v4
+
+    :cond_after_unload
+    invoke-static {p0}, Lapp/solina/cfbridge/LlmBridge;->postStatus(Lapp/solina/cfbridge/MainActivity;)V
+
     return-void
 .end method
 
